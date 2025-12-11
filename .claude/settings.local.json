@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -3.11 -c \"import torchcodec; print(dir(torchcodec))\")",
+      "Bash(export PATH=\"/c/ffmpeg-8.0-essentials_build/bin:$PATH\")",
+      "Bash(py -3.11 voiceDetect.py \"C:/Users/chih-cheng/Downloads/zh9fi-o9nil.mp3\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

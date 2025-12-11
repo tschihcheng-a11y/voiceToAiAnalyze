@@ -1,0 +1,7 @@
+openai-whisper
+pyannote.audio
+torch
+torchaudio
+soundfile
+pydub
+ffmpeg-python

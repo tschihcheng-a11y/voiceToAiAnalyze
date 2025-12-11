@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.env
+
+# VSCode
+.vscode/
+#claude
+.claude/
+# API key / config
+api_key.json
+
+# Output files
+output/*.txt
+output/*.md
+output/*.json
+!output/.gitkeep
